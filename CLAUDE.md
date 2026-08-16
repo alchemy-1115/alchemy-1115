@@ -1,0 +1,15 @@
+# alchemy-1115（GitHubプロフィールREADME）のローカルルール
+
+## Git 運用
+
+- **このリポジトリは main 直コミット・直 push 可（ブランチ・PR 不要）**。グローバルの「PR 経由必須」ルールはここでは適用しない。
+- GitHub 側の Branch Protection で main への force push とブランチ削除を禁止している。
+- push 前のユーザー確認は引き続き必要。
+
+## 構成
+
+- `README.md` — プロフィール本体（GitHub の profile README として表示される）
+- `header.svg` / `footer.svg` / `badges/*.svg` — 自前SVG素材（Noto Sans JP サブセット埋め込み）
+- `scripts/gen_svgs.py` — ヘッダー・バッジの再生成スクリプト。文言や色を変えたらこれを実行する
+- `scripts/fonts/*.b64` — サブセットフォント（base64）。**収録グリフ限定**なので、新しい文字を使う場合は Google Fonts CSS API の `text=` パラメータで再取得が必要
+- 資格バッジ（shields.io）と GitHub Stats カードは外部サービス参照。Stats の公開インスタンスは混雑時 503 になるが放置で回復する
