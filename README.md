@@ -23,7 +23,6 @@
 </p>
 
 <p>
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=alchemy-1115&show_icons=true&bg_color=0a1228&title_color=9dd6f0&text_color=c9d1d9&icon_color=9dd6f0&border_color=373e5a" alt="GitHub Stats" />
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=alchemy-1115&layout=compact&bg_color=0a1228&title_color=9dd6f0&text_color=c9d1d9&border_color=373e5a" alt="Top Languages" />
 </p>
 
