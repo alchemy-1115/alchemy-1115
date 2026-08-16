@@ -12,4 +12,4 @@
 - `header.svg` / `footer.svg` / `badges/*.svg` — 自前SVG素材（Noto Sans JP サブセット埋め込み）
 - `scripts/gen_svgs.py` — ヘッダー・バッジの再生成スクリプト。文言や色を変えたらこれを実行する
 - `scripts/fonts/*.b64` — サブセットフォント（base64）。**収録グリフ限定**なので、新しい文字を使う場合は Google Fonts CSS API の `text=` パラメータで再取得が必要
-- 資格バッジ（shields.io）と GitHub Stats カードは外部サービス参照。Stats の公開インスタンスは混雑時 503 になるが放置で回復する
+- 資格バッジ（shields.io）と GitHub Stats カードは外部サービス参照。Stats は github-stats-extended（本家 github-readme-stats の organization メンテ後継 fork・完全互換）の公開インスタンスを使用。本家の公開インスタンスが混雑時 503 を頻発したため移行した（2026-08）
