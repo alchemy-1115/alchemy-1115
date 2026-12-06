@@ -8,8 +8,8 @@
 
 ## 構成
 
-- `README.md` — プロフィール本体（GitHub の profile README として表示される）。自己紹介・資格・登壇などの中身は自己紹介ページ（ryotaroharada.com）に合わせている。更新したらサイト側とずれていないか見比べる
+- `README.md` — プロフィール本体（GitHub の profile README として表示される）。自己紹介文は自己紹介ページ（ryotaroharada.com）と同じ。サイト側を直したらこちらも合わせる
 - `header.svg` / `footer.svg` / `badges/*.svg` — 自前SVG素材（Noto Sans JP サブセット埋め込み）
 - `scripts/gen_svgs.py` — ヘッダー・バッジの再生成スクリプト。文言や色を変えたらこれを実行する
 - `scripts/fonts/*.b64` — サブセットフォント（base64）。**収録グリフ限定**なので、新しい文字を使う場合は Google Fonts CSS API の `text=` パラメータで再取得が必要
-- 資格バッジ（shields.io）と GitHub Stats カードは外部サービス参照。Stats は github-stats-extended（本家 github-readme-stats の organization メンテ後継 fork・完全互換）の公開インスタンスを使用。本家の公開インスタンスが混雑時 503 を頻発したため移行した（2026-08）
+- SNS バッジ（shields.io。LinkedIn は simple-icons から消えたため、ロゴを base64 で埋め込んでいる）と Top Languages カードは外部サービス参照。Stats は github-stats-extended（本家 github-readme-stats の organization メンテ後継 fork・完全互換）の公開インスタンスを使用。本家の公開インスタンスが混雑時 503 を頻発したため移行した（2026-08）

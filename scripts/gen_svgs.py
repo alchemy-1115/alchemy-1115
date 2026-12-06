@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """プロフィールREADME用のヘッダーSVGとバッジSVGを生成する"""
 import pathlib
-import re
 
 SCRIPT_DIR = pathlib.Path(__file__).parent
 OUT = SCRIPT_DIR.parent
@@ -78,35 +77,11 @@ def solid_badge(message: str, fname: str, bg: str = ACCENT, fg: str = NAVY_DEEP)
 """
     (BADGE_DIR / fname).write_text(svg)
 
-def icon_badge(text: str, icon_file: str, fname: str, bg: str, fg: str):
-    """simple-icons ロゴ + テキストのSNSバッジ"""
-    src = (SCRIPT_DIR / "icons" / icon_file).read_text()
-    inner = re.sub(r"<title>.*?</title>", "", re.search(r"<svg[^>]*>(.*)</svg>", src, re.S).group(1))
-    pad_l, icon, gap, pad_r = 11, 14, 7, 13
-    tw = text_w(text)
-    w = round(pad_l + icon + gap + tw + pad_r)
-    tx = pad_l + icon + gap
-    svg = f"""<svg width="{w}" height="28" viewBox="0 0 {w} 28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{text}">
-  {FONT_STYLE}
-  <rect width="{w}" height="28" rx="4" fill="{bg}"/>
-  <g transform="translate({pad_l}, 7) scale({icon / 24})" fill="{fg}" color="{fg}">{inner}</g>
-  <text x="{tx}" y="18" fill="{fg}">{text}</text>
-</svg>
-"""
-    (BADGE_DIR / fname).write_text(svg)
-
 # ---- 肩書きバッジ ----
 two_tone_badge("JAWS-UG Sainokuni Saitama", "Organizer", "jawsug.svg")
 two_tone_badge("2024-2026", "Japan AWS All Certifications Engineer", "allcert.svg")
 solid_badge("AWS Community Builder Serverless", "builder.svg")
 
-# ---- SNSバッジ ----
-icon_badge("Qiita", "qiita.svg", "sns-qiita.svg", ACCENT, NAVY_DEEP)
-icon_badge("X", "x.svg", "sns-x.svg", NAVY, ACCENT)
-icon_badge("Speaker Deck", "speakerdeck.svg", "sns-speakerdeck.svg", SLATE, ACCENT)
-icon_badge("ryotaroharada.com", "web.svg", "sns-web.svg", SLATE, ACCENT)
-icon_badge("Facebook", "facebook.svg", "sns-facebook.svg", ACCENT, NAVY_DEEP)
-icon_badge("LinkedIn", "linkedin.svg", "sns-linkedin.svg", NAVY, ACCENT)
 
 # ---- ヘッダーSVG（フォント埋め込み + 水色） ----
 header = f"""<svg width="854" height="230" viewBox="0 0 854 230" xmlns="http://www.w3.org/2000/svg">
