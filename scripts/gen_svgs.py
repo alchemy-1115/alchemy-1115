@@ -7,7 +7,8 @@ OUT = SCRIPT_DIR.parent
 BADGE_DIR = OUT / "badges"
 BADGE_DIR.mkdir(exist_ok=True)
 
-HEADER_FONT = (SCRIPT_DIR / "fonts" / "header-font.b64").read_text().strip()
+HEADER_TITLE_FONT = (SCRIPT_DIR / "fonts" / "header-title-font.b64").read_text().strip()
+HEADER_SUB_FONT = (SCRIPT_DIR / "fonts" / "header-sub-font.b64").read_text().strip()
 BADGE_FONT = (SCRIPT_DIR / "fonts" / "badge-font.b64").read_text().strip()
 
 # パレット
@@ -74,10 +75,12 @@ header = f"""<svg width="854" height="230" viewBox="0 0 854 230" xmlns="http://w
     </linearGradient>
   </defs>
   <style>
-    @font-face {{ font-family: 'NSJ'; font-weight: 700;
-      src: url(data:font/woff2;base64,{HEADER_FONT}) format('woff2'); }}
-    .title {{ font: 700 46px 'NSJ', 'Noto Sans JP', 'Hiragino Sans', sans-serif; fill: {ACCENT}; }}
-    .desc {{ font: 700 20px 'NSJ', 'Noto Sans JP', 'Hiragino Sans', sans-serif; fill: {ACCENT}; letter-spacing: 2px; }}
+    @font-face {{ font-family: 'SG'; font-weight: 700;
+      src: url(data:font/woff2;base64,{HEADER_TITLE_FONT}) format('woff2'); }}
+    @font-face {{ font-family: 'ZKG'; font-weight: 700;
+      src: url(data:font/woff2;base64,{HEADER_SUB_FONT}) format('woff2'); }}
+    .title {{ font: 700 46px 'SG', 'Space Grotesk', sans-serif; fill: {ACCENT}; }}
+    .desc {{ font: 700 20px 'ZKG', 'Zen Kaku Gothic New', 'Hiragino Sans', sans-serif; fill: {ACCENT}; letter-spacing: 2px; }}
     .fadein {{ opacity: 0; animation: fadeIn 1.2s ease-in-out forwards; }}
     @keyframes fadeIn {{ to {{ opacity: 1; }} }}
   </style>
