@@ -46,25 +46,6 @@ FONT_STYLE = f"""<style>
     text {{ font: 700 11px 'NSJ', 'Noto Sans JP', -apple-system, 'Segoe UI', sans-serif; letter-spacing: 0.5px; }}
   </style>"""
 
-def two_tone_badge(label: str, message: str, fname: str):
-    """左=SLATE(白文字)、右=ACCENT(濃紺文字) の2色バッジ"""
-    pad = 12
-    w1 = round(text_w(label) + pad * 2)
-    w2 = round(text_w(message) + pad * 2)
-    w = w1 + w2
-    svg = f"""<svg width="{w}" height="28" viewBox="0 0 {w} 28" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{label}: {message}">
-  {FONT_STYLE}
-  <defs><clipPath id="r"><rect width="{w}" height="28" rx="4"/></clipPath></defs>
-  <g clip-path="url(#r)">
-    <rect width="{w1}" height="28" fill="{SLATE}"/>
-    <rect x="{w1}" width="{w2}" height="28" fill="{ACCENT}"/>
-  </g>
-  <text x="{w1 / 2}" y="18" text-anchor="middle" fill="#ffffff">{label}</text>
-  <text x="{w1 + w2 / 2}" y="18" text-anchor="middle" fill="{NAVY_DEEP}">{message}</text>
-</svg>
-"""
-    (BADGE_DIR / fname).write_text(svg)
-
 def solid_badge(message: str, fname: str, bg: str = ACCENT, fg: str = NAVY_DEEP):
     """単色バッジ"""
     pad = 14
@@ -78,8 +59,8 @@ def solid_badge(message: str, fname: str, bg: str = ACCENT, fg: str = NAVY_DEEP)
     (BADGE_DIR / fname).write_text(svg)
 
 # ---- 肩書きバッジ ----
-two_tone_badge("JAWS-UG Sainokuni Saitama", "Organizer", "jawsug.svg")
-two_tone_badge("2024-2026", "Japan AWS All Certifications Engineer", "allcert.svg")
+solid_badge("JAWS-UG Sainokuni Saitama Organizer", "jawsug.svg")
+solid_badge("2024-2026 Japan AWS All Certifications Engineer", "allcert.svg")
 solid_badge("AWS Community Builder Serverless", "builder.svg")
 
 
