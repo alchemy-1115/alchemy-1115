@@ -1,40 +1,42 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="あるけみー（原田 涼太郎 / Ryotaro Harada）" width="640"></picture>
+<div align="center">
 
-AWS と生成 AI を、手を動かしながら学んで発信しています。開発部門でプロダクトオーナーをしながら、JAWS-UG 彩の国埼玉支部を運営しています。
+<img src="./header.svg" alt="Ryotaro Harada（あるけみー）" width="100%" />
 
 <p>
-  <a href="https://ryotaroharada.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-web-dark.svg"><img src="./assets/link-web-light.svg" alt="ryotaroharada.com"></picture></a>
-  <a href="https://qiita.com/ry-harada"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-qiita-dark.svg"><img src="./assets/link-qiita-light.svg" alt="Qiita"></picture></a>
-  <a href="https://speakerdeck.com/alchemy1115"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-speakerdeck-dark.svg"><img src="./assets/link-speakerdeck-light.svg" alt="Speaker Deck"></picture></a>
-  <a href="https://x.com/symphonius_ryo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg"><img src="./assets/link-x-light.svg" alt="X"></picture></a>
-  <a href="https://www.facebook.com/share/18tzLQaZEQ/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-facebook-dark.svg"><img src="./assets/link-facebook-light.svg" alt="Facebook"></picture></a>
-  <a href="https://www.linkedin.com/in/ryotaro-harada-908012280/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg"><img src="./assets/link-linkedin-light.svg" alt="LinkedIn"></picture></a>
+  <img src="./badges/jawsug.svg" alt="JAWS-UG Sainokuni Saitama Organizer" />
+  <br />
+  <img src="./badges/allcert.svg" alt="2024-2026 Japan AWS All Certifications Engineer" />
+  <br />
+  <img src="./badges/builder.svg" alt="AWS Community Builder Serverless" />
 </p>
 
-<img src="./assets/terminal.svg" alt="$ uvx alchemy1115" width="448">
+<p>
+  <img src="https://img.shields.io/badge/IPA-SC_%2F_NW_%2F_AP_%2F_FE_%2F_SG-9dd6f0?style=flat-square&labelColor=162040" alt="IPA 情報処理安全確保支援士 / ネットワークスペシャリスト / 応用情報 / 基本情報 / 情報セキュリティマネジメント" />
+  <img src="https://img.shields.io/badge/Registered-Scrum_Master_%2F_Product_Owner-9dd6f0?style=flat-square&labelColor=162040" alt="Registered Scrum Master / Registered Product Owner" />
+  <img src="https://img.shields.io/badge/Claude_Certified-Architect_Professional_%2F_Developer_%2F_Associate-9dd6f0?style=flat-square&labelColor=162040" alt="Claude Certified Architect – Professional / Developer – Foundations / Associate – Foundations" />
+  <img src="https://img.shields.io/badge/JDLA-G%E6%A4%9C%E5%AE%9A-9dd6f0?style=flat-square&labelColor=162040" alt="JDLA G検定" />
+  <img src="https://img.shields.io/badge/%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E4%B8%BB%E4%BB%BB%E6%8A%80%E8%A1%93%E8%80%85-%E4%BC%9D%E9%80%81%E4%BA%A4%E6%8F%9B-9dd6f0?style=flat-square&labelColor=162040" alt="電気通信主任技術者（伝送交換）" />
+  <img src="https://img.shields.io/badge/Oracle-Java_Gold_SE_11-9dd6f0?style=flat-square&labelColor=162040" alt="Oracle Certified Java Programmer, Gold SE 11" />
+</p>
 
-`uvx alchemy1115` を実行すると、ターミナルにプロフィールカードが出ます。
+<p>
+  <a href="https://ryotaroharada.com/"><img src="./badges/sns-web.svg" alt="ryotaroharada.com" /></a>
+  <a href="https://qiita.com/ry-harada"><img src="./badges/sns-qiita.svg" alt="Qiita" /></a>
+  <a href="https://x.com/symphonius_ryo"><img src="./badges/sns-x.svg" alt="X" /></a>
+  <a href="https://speakerdeck.com/alchemy1115"><img src="./badges/sns-speakerdeck.svg" alt="Speaker Deck" /></a>
+  <a href="https://www.facebook.com/share/18tzLQaZEQ/"><img src="./badges/sns-facebook.svg" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/ryotaro-harada-908012280/"><img src="./badges/sns-linkedin.svg" alt="LinkedIn" /></a>
+</p>
+
+</div>
 
 ## 自己紹介
+
+AWS と生成 AI を、手を動かしながら学んで発信しています。
 
 開発部門で AWS と出会い、業務の外でも学び続けて 2024 年に AWS 認定を全冠しました。内製開発では開発者とスクラムマスターを経験し、いまはプロダクトオーナーを担当しています。
 
 2025 年に JAWS-UG 彩の国埼玉支部の運営となり、勉強会を開いています。2026 年に AWS Community Builder（Serverless）に選ばれました。
-
-## 資格・表彰
-
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cert-aws-dark.svg"><img src="./assets/cert-aws-light.svg" alt="AWS: Japan All AWS Certifications Engineers（2024〜2026 年）、AWS Community Builder since 2026（Serverless）" width="416"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cert-scrum-dark.svg"><img src="./assets/cert-scrum-light.svg" alt="スクラム: Registered Scrum Master、Registered Product Owner（Scrum Inc.）" width="416"></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cert-ipa-dark.svg"><img src="./assets/cert-ipa-light.svg" alt="情報処理技術者試験・情報処理安全確保支援士: 情報処理安全確保支援士、ネットワークスペシャリスト試験、応用情報技術者試験、基本情報技術者試験、情報セキュリティマネジメント試験" width="416"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cert-ai-dark.svg"><img src="./assets/cert-ai-light.svg" alt="AI: Claude Certified Architect – Professional、Claude Certified Developer – Foundations、Claude Certified Associate – Foundations、G検定" width="416"></picture>
-</p>
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cert-tel-dark.svg"><img src="./assets/cert-tel-light.svg" alt="電気通信: 電気通信主任技術者（伝送交換）" width="416"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cert-prog-dark.svg"><img src="./assets/cert-prog-light.svg" alt="プログラミング: Oracle Certified Java Programmer, Gold SE 11" width="416"></picture>
-</p>
 
 ## 登壇
 
@@ -56,4 +58,12 @@ AWS と生成 AI を、手を動かしながら学んで発信しています。
 
 [JAWS-UG 彩の国埼玉支部](https://jawsug-sainokuni-saitama.connpass.com/)の運営をしています。「関東で JAWS-UG の支部がないのは埼玉だけ」という話を見かけて運営に手を挙げ、2025 年 4 月の #0 から勉強会を続けています。
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=alchemy-1115&layout=compact&hide_border=true&bg_color=0d1117&title_color=e8ecf5&text_color=9aa5ba"><img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=alchemy-1115&layout=compact&hide_border=true&bg_color=ffffff&title_color=18233a&text_color=5a6579" alt="Top Languages"></picture>
+<div align="center">
+
+<p>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=alchemy-1115&layout=compact&bg_color=0a1228&title_color=9dd6f0&text_color=c9d1d9&border_color=373e5a" alt="Top Languages" />
+</p>
+
+<img src="./footer.svg" alt="" width="100%" />
+
+</div>

@@ -8,7 +8,8 @@
 
 ## 構成
 
-- `README.md` — プロフィール本体（GitHub の profile README として表示される）。見た目は自己紹介ページ（ryotaroharada.com）に合わせている。文言・資格・登壇を更新したら、サイト側とずれていないか見比べる
-- `assets/*-light.svg` / `assets/*-dark.svg` — 自前SVG素材（ヘッダー・リンク・資格カード）。README では `<picture>` で GitHub のライト／ダークに合わせて出し分ける。`assets/terminal.svg` だけは両テーマ共通
-- `scripts/gen_svgs.py` — `assets/` の再生成スクリプト。文言や色を変えたら `uv run --with 'fonttools[woff]' python scripts/gen_svgs.py` で作り直す。フォント（M PLUS 2・Inter・M PLUS 1 Code）は実行のたびに Google Fonts の `text=` で使う文字だけ取り、SVG に埋め込む（ネット接続が必要）
-- Top Languages カードは外部サービス参照。Stats は github-stats-extended（本家 github-readme-stats の organization メンテ後継 fork・完全互換）の公開インスタンスを使用。本家の公開インスタンスが混雑時 503 を頻発したため移行した（2026-08）
+- `README.md` — プロフィール本体（GitHub の profile README として表示される）。自己紹介・資格・登壇などの中身は自己紹介ページ（ryotaroharada.com）に合わせている。更新したらサイト側とずれていないか見比べる
+- `header.svg` / `footer.svg` / `badges/*.svg` — 自前SVG素材（Noto Sans JP サブセット埋め込み）
+- `scripts/gen_svgs.py` — ヘッダー・バッジの再生成スクリプト。文言や色を変えたらこれを実行する
+- `scripts/fonts/*.b64` — サブセットフォント（base64）。**収録グリフ限定**なので、新しい文字を使う場合は Google Fonts CSS API の `text=` パラメータで再取得が必要
+- 資格バッジ（shields.io）と GitHub Stats カードは外部サービス参照。Stats は github-stats-extended（本家 github-readme-stats の organization メンテ後継 fork・完全互換）の公開インスタンスを使用。本家の公開インスタンスが混雑時 503 を頻発したため移行した（2026-08）
